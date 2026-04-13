@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://cbylxri62le0c"]
+
+[ext_resource type="Script" uid="uid://bgb03siy0ph76" path="res://mode_scene.gd" id="1_ngd"]
+[ext_resource type="Texture2D" uid="uid://cqkvm8d2gwbdo" path="res://PNG/asset/newBackGR.jpg" id="2_0ei0f"]
+
+[node name="ModeScene" type="Node2D" unique_id=64513647]
+script = ExtResource("1_ngd")
+
+[node name="btnPLayer" type="Button" parent="." unique_id=1645727834]
+offset_left = 465.0
+offset_top = 365.0
+offset_right = 690.0
+offset_bottom = 439.0
+text = "Người chơi"
+
+[node name="btnAI" type="Button" parent="." unique_id=1094757703]
+offset_left = 464.0
+offset_top = 465.0
+offset_right = 689.0
+offset_bottom = 539.0
+text = "Máy chơi"
+
+[node name="btnPLayer2" type="Button" parent="." unique_id=842199262]
+offset_left = 30.0
+offset_top = 548.0
+offset_right = 255.0
+offset_bottom = 622.0
+text = "Quay lại"
+
+[node name="NewBackGr" type="Sprite2D" parent="." unique_id=1696440841]
+z_index = -3000
+position = Vector2(569.2201, 330.75)
+scale = Vector2(1.127383, 1.127383)
+texture = ExtResource("2_0ei0f")
+
+[connection signal="pressed" from="btnPLayer" to="." method="_on_btn_p_layer_pressed"]
+[connection signal="pressed" from="btnAI" to="." method="_on_btn_ai_pressed"]
+[connection signal="pressed" from="btnPLayer2" to="." method="_on_btn_p_layer_2_pressed"]

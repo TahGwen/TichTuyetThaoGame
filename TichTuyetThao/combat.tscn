@@ -1,0 +1,138 @@
+[gd_scene format=3 uid="uid://dxeowx86op0uy"]
+
+[ext_resource type="Script" uid="uid://dfi5wxp6vjl80" path="res://combat.gd" id="1_cmbt"]
+[ext_resource type="Texture2D" uid="uid://du1ov60j756ga" path="res://PNG/character/SaneCombat-remove.png" id="1_kx3u1"]
+[ext_resource type="Texture2D" uid="uid://cdmxbxef2386e" path="res://PNG/animation/snapedit_1769589655194.png" id="2_ga4lu"]
+[ext_resource type="Texture2D" uid="uid://xj8upy4xnbsc" path="res://PNG/asset/BackGroundCombat.png" id="3_u30h6"]
+
+[node name="Combat" type="Node2D" unique_id=853329392]
+script = ExtResource("1_cmbt")
+
+[node name="enemy" type="Control" parent="." unique_id=1894230019]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 848.0
+offset_top = 39.0
+offset_right = 1088.0
+offset_bottom = 270.0
+metadata/_edit_use_anchors_ = true
+
+[node name="enemy_name" type="Label" parent="enemy" unique_id=1555898633]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 1.1333333
+anchor_right = 1.1333333
+offset_left = -236.0
+offset_top = -13.0
+offset_right = -74.0
+offset_bottom = 32.0
+text = "Chuột Sane"
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="enemyHP" type="ProgressBar" parent="enemy" unique_id=1746960606]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.045833334
+anchor_top = -0.030303031
+anchor_right = 0.045833334
+anchor_bottom = -0.030303031
+offset_left = -289.0
+offset_top = 39.0
+offset_right = -22.0
+offset_bottom = 66.0
+metadata/_edit_use_anchors_ = true
+
+[node name="enemy_pic" type="TextureRect" parent="enemy" unique_id=518771376]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="SaneCombatRemove" type="Sprite2D" parent="enemy/enemy_pic" unique_id=478805801]
+position = Vector2(153, 114)
+scale = Vector2(0.58407086, 0.6445427)
+texture = ExtResource("1_kx3u1")
+flip_h = true
+
+[node name="player" type="Control" parent="." unique_id=1430955153]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 840.0
+offset_top = 45.0
+offset_right = 1080.0
+offset_bottom = 276.0
+metadata/_edit_use_anchors_ = true
+
+[node name="playerHP" type="ProgressBar" parent="player" unique_id=312303718]
+layout_mode = 0
+offset_left = -835.0
+offset_top = 118.0
+offset_right = -568.0
+offset_bottom = 145.0
+
+[node name="player_pic" type="TextureRect" parent="player" unique_id=61239212]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -3.4710002
+anchor_top = 0.71400005
+anchor_right = -3.4710002
+anchor_bottom = 0.71400005
+offset_left = 0.040039063
+offset_top = 0.06599426
+offset_right = 0.040039063
+offset_bottom = 0.06599426
+
+[node name="NemChua" type="Sprite2D" parent="player/player_pic" unique_id=1668809346]
+position = Vector2(131, 106.000015)
+scale = Vector2(0.35294127, 0.35294127)
+texture = ExtResource("2_ga4lu")
+
+[node name="Panel" type="Panel" parent="." unique_id=245258445]
+offset_left = -4.0
+offset_top = 454.0
+offset_right = 1151.0
+offset_bottom = 648.0
+
+[node name="Fight" type="Button" parent="Panel" unique_id=510285395]
+layout_mode = 0
+offset_left = 56.0
+offset_top = 56.0
+offset_right = 274.1191
+offset_bottom = 141.0
+text = "Đánh"
+autowrap_trim_flags = 64
+icon_alignment = 1
+
+[node name="Heavy" type="Button" parent="Panel" unique_id=544837512]
+layout_mode = 0
+offset_left = 330.0
+offset_top = 54.0
+offset_right = 546.0
+offset_bottom = 140.0
+text = "Phá Giáp"
+
+[node name="Run" type="Button" parent="Panel" unique_id=1137396421]
+layout_mode = 0
+offset_left = 870.0
+offset_top = 58.0
+offset_right = 1086.0
+offset_bottom = 144.0
+text = "Bảy Chọ"
+
+[node name="Block" type="Button" parent="Panel" unique_id=33910233]
+layout_mode = 0
+offset_left = 600.0
+offset_top = 57.0
+offset_right = 816.0
+offset_bottom = 143.0
+text = "Đỡ"
+
+[node name="BackGroundCombat" type="Sprite2D" parent="." unique_id=1218898656]
+z_index = -3000
+position = Vector2(589, 328.00003)
+scale = Vector2(0.42089847, 0.42089844)
+texture = ExtResource("3_u30h6")

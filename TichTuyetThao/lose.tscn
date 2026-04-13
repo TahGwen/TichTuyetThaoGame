@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://3sgsbqei52vv"]
+
+[ext_resource type="Script" uid="uid://c6spobvtnoh8k" path="res://lose.gd" id="1_lsgd"]
+[ext_resource type="Texture2D" uid="uid://b7p2876ttmwrb" path="res://PNG/asset/lose.jpg" id="1_rtc1j"]
+
+[node name="Lose" type="Node2D" unique_id=2046253153]
+script = ExtResource("1_lsgd")
+
+[node name="Lose" type="Sprite2D" parent="." unique_id=820848456]
+z_index = -3000
+position = Vector2(575.2201, 322.75)
+scale = Vector2(1.127383, 1.127383)
+texture = ExtResource("1_rtc1j")
